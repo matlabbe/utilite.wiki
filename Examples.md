@@ -1,11 +1,11 @@
 
 These examples can be found at http://code.google.com/p/utilite/source/browse/trunk/utilite/examples. Please refer to the [API documentation](http://utilite.googlecode.com/svn/trunk/doc/html/index.html) for information about these classes.
-# Logger and events #
+# Logger and events
 Note : the communication used between threads is events-based.
 
 This example code can be found at [events.cpp](http://code.google.com/p/utilite/source/browse/trunk/utilite/examples/events.cpp)
 Output :
-```
+```bash
 [ INFO] (2010-09-25 18:08:20) eventsExample.cpp:53::main() This message is logged.
 [ INFO] (2010-09-25 18:08:20) eventsExample.cpp:32::handleEvent() SpecialEvent "1" received!
 [ INFO] (2010-09-25 18:08:20) eventsExample.cpp:32::handleEvent() SpecialEvent "2" received!
@@ -15,7 +15,7 @@ Output :
 ```
 
 Code :
-```
+```cpp
 // Main include of the library
 #include <utilite/UtiLite.h>
 
@@ -98,10 +98,10 @@ int main(int argc, char * argv[])
 }
 ```
 
-# Threads #
+# Threads 
 This example code can be found at [simpleThread.cpp](http://code.google.com/p/utilite/source/browse/trunk/utilite/examples/simpleThread.cpp).
 Output :
-```
+```bash
 Example with the UThread class
 
 This is called once before entering the main thread loop.
@@ -113,7 +113,7 @@ Thread woke up!
 SimpleThread destructor
 ```
 Code :
-```
+```cpp
 #include <utilite/UThread.h>
 #include <stdio.h>
 
@@ -164,11 +164,11 @@ int main(int argc, char * argv[])
 }
 ```
 
-# Producer-Consumer problem #
+# Producer-Consumer problem 
 This example code can be found at [producerConsumer.cpp](http://code.google.com/p/utilite/source/browse/trunk/utilite/examples/producerConsumer.cpp).
 
 Output :
-```
+```bash
 [ INFO] (2010-12-21 15:58:23) p500 posting 0
 [ INFO] (2010-12-21 15:58:23) p1000 posting 0
 [ INFO] (2010-12-21 15:58:23) Consumer received 0
@@ -196,7 +196,7 @@ Output :
 ```
 
 Code :
-```
+```cpp
 #include <utilite/UThread.h>
 #include <utilite/UEventsHandler.h>
 #include <utilite/ULogger.h>
@@ -266,11 +266,11 @@ int main(int argc, char * argv[])
 }
 ```
 
-# Events with threads #
+# Events with threads
 This example code can be found at [counterThread.cpp](http://code.google.com/p/utilite/source/browse/trunk/utilite/examples/counterThread.cpp).
 
 Output :
-```
+```bash
  count=0
  count=1
  count=2
@@ -284,7 +284,7 @@ Output :
  count=4
 ```
 Code :
-```
+```cpp
 #include "utilite/UThread.h"
 #include "utilite/UEventsHandler.h"
 #include "utilite/UEventsManager.h"
